@@ -1,0 +1,4 @@
+interface:
+  display_name: "跑团"
+  short_description: "加入朋友的双人文字跑团，同步现场、公开行动与公共骰点"
+  default_prompt: "使用 $trpg 加入骰桌，先同步公开消息，不发送行动。"
